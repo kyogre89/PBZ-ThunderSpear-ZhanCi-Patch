@@ -1,0 +1,1683 @@
+{
+  "pack_id": "ThunderSpearChangHong",
+  "keep_native_attack_tuning": [
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_06.GA_ChangHong_Skill_06_C"
+  ],
+  "mod_help_external": true,
+  "base_row_name": "长形黑伤",
+  "appearance_row_name": "雷霆枪",
+  "unarmed_socket": "Pt_LongBlade_Back_Socket",
+  "display_name": "真·雷霆枪",
+  "additional_execution_anims": [
+    {
+      "executor_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/ZiMingJian/EXE/GA_Hun_BEx_ZiMingJian_M_01.GA_Hun_BEx_ZiMingJian_M_01_C",
+      "executed_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/ZiMingJian/EXE/GA_Hun_BEd_ZiMingJian_M_01.GA_Hun_BEd_ZiMingJian_M_01_C"
+    }
+  ],
+  "execution_timelines": [
+    {
+      "executor_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/ZiMingJian/EXE/GA_Hun_BEx_ZiMingJian_M_01.GA_Hun_BEx_ZiMingJian_M_01_C",
+      "executed_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/ZiMingJian/EXE/GA_Hun_BEd_ZiMingJian_M_01.GA_Hun_BEd_ZiMingJian_M_01_C",
+      "source_executor": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Grab/GA_ChangHong_Grab_01_GEx.GA_ChangHong_Grab_01_GEx_C",
+      "source_executed": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Grab/GA_ChangHong_Grab_01_GEd.GA_ChangHong_Grab_01_GEd_C"
+    }
+  ],
+  "inherit_snap_soul_text": false,
+  "simple_description": "长鸿所用的青锋长枪，枪尖萦绕电光。",
+  "equip_description": "长鸿以此枪引雷。枪身蓄电，出招时雷波与落雷相随。",
+  "mod_help_text": "",
+  "ability_descriptions": [
+    {
+      "title": "地面轻击",
+      "description": "<InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>\n连续使出五段轻击，末段<Character_Yellow_Decorator2>【蓄雷震击】</>在枪身蓄电时触发雷电强化。"
+    },
+    {
+      "title": "惊雷枪法",
+      "description": "<InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>　惊雷枪法·一式\n<InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>　惊雷枪法·二式\n<InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>　惊雷枪法·三式\n<InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>　雷霆再临\n从前三式中的任一式起，继续按<InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>可逐式接到雷霆再临。前三式以枪身击中敌人时可积累精纯杀气。杀气充足时消耗杀气得到强化。"
+    },
+    {
+      "title": "地面重击",
+      "description": "<InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>\n依次使出挥斩、二连斩和重刺。收枪时可直接拔枪起手。"
+    },
+    {
+      "title": "重击接轻击",
+      "description": "<InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>　横扫\n<InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>　乱舞\n<InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/><InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>　旋身甩枪\n横扫或乱舞后，继续按<InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>可接下一招。"
+    },
+    {
+      "title": "后撤追击",
+      "description": "后闪或原地闪避后，按<InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>使出后撤枪波，扇形打出三道枪波。雷电强化期间改为唤下两道落雷。\n后撤枪波后，再按<InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>接黑光跳劈，按<InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>接雷枪突刺。"
+    },
+    {
+      "title": "左闪追击",
+      "description": "左闪后按<InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>使出左闪快枪。雷电强化期间，向两侧各打出一道枪波。\n左闪快枪后，再按<InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>接右闪突刺，按<InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>接雷枪突刺。"
+    },
+    {
+      "title": "突刺追击",
+      "description": "疾跑中、前闪或右闪后，或出现击杀追击机会时，按<InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>使出右闪突刺。\n疾跑中、任意方向闪避后，或出现击杀追击机会时，按<InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>使出雷枪突刺，默认消耗杀气。"
+    },
+    {
+      "title": "引雷强化",
+      "description": "在地面按住<InputAction id=\"Stance\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>，再按<InputAction id=\"SpecialAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>引雷，无需精纯杀气。引雷和地面第五段轻击都能触发<Character_Yellow_Decorator2>【雷电强化】</>，默认持续 <WeaponDes_Num_Green>15</> 秒。\n强化期间，雷枪招式命中敌人会造成额外雷电伤害。除惊雷坠直接使敌人麻痹外，其他招式会累积麻痹。\n以任一招再次触发强化，倒计时都会重置为设定时长。战斗界面的雷电图标显示剩余时间。可在模组说明中调整时长或开启长鸿战斗曲。"
+    },
+    {
+      "title": "惊雷坠",
+      "description": "<InputAction id=\"SpecialAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>\n在地面单按绝技，消耗 <WeaponDes_Num_Green>1</> <Niagara id=\"Fire\"/>，蓄势腾空后持枪砸下。枪击与落雷触及敌人即使其<Character_Yellow_Decorator2>麻痹</>，被格挡时也会触发。\n雷电强化期间，落地时还会向五个方向齐射雷波，雷波同样会使触及的敌人麻痹。"
+    },
+    {
+      "title": "空中攻击",
+      "description": "空中按<InputAction id=\"LightAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>使出黑光跳劈，按<InputAction id=\"HeavyAttack\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>使出旋枪坠击。\n雷电强化期间，两招落地时都会唤下落雷。"
+    },
+    {
+      "title": "回马枪与雷枪投",
+      "description": "在地面按<InputAction id=\"ChangeWeapon\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>切入真·雷霆枪，即可使出回马枪。\n在地面按住<InputAction id=\"Stance\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>，再按<InputAction id=\"Execution\" height=\"26\" RightPadding=\"5\" LeftPadding=\"0\"/>使出雷枪投。"
+    }
+  ],
+  "upgrade_descriptions": {
+    "/PBZCombatAsset/ActorData/Players/Hun/Weapon/Long/UpgradeData/GE_Weapon_Long_CanBuff.GE_Weapon_Long_CanBuff_C": {
+      "title": "长枪淬炼·一",
+      "description": "引雷强化附加的雷电伤害与麻痹积累提升 <WeaponDes_Num_Green>5%</>。"
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Weapon/Long/UpgradeData/GE_Weapon_Long_BBB.GE_Weapon_Long_BBB_C": {
+      "title": "长枪淬炼·二",
+      "description": "引雷强化附加的雷电伤害与麻痹积累加成提高至 <WeaponDes_Num_Green>10%</>。"
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Weapon/Long/UpgradeData/GE_Weapon_Long_BBBB.GE_Weapon_Long_BBBB_C": {
+      "title": "长枪淬炼·三",
+      "description": "引雷强化附加的雷电伤害与麻痹积累加成提高至 <WeaponDes_Num_Green>15%</>。"
+    }
+  },
+  "upgrade_text_by_key": {
+    "Weapon_014": "真·雷霆枪",
+    "Weapon_FunctionName_012_Re": "真·雷霆枪",
+    "Weapon_FunctionDes_012_Re": "",
+    "Weapon_Function_012_10": ""
+  },
+  "ability_defaults": {
+    "activation_required_tags": [
+      "CharacterState.Space.Ground"
+    ],
+    "activation_blocked_tags": [
+      "CharacterState.Hitreact.Phase.Combo",
+      "CharacterState.Dead"
+    ],
+    "current_input": "/PBZInput/InputActions/IA_AttackL_Press.IA_AttackL_Press",
+    "cooldown": 0,
+    "charges": 1
+  },
+  "change_weapon_abilities": [
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_SWT.GA_Hun_Long_SWT_C",
+    "/PBZCombatAsset/Prototypes/Abilities/BP_SwitchAttack_DefaultAir.BP_SwitchAttack_DefaultAir_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/PoJun/GA_Hun_PoJun_SWT_02.GA_Hun_PoJun_SWT_02_C"
+  ],
+  "remove_equip_abilities": [
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_A_Draw.GA_Hun_Long_A_Draw_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_A.GA_Hun_Long_A_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_AA.GA_Hun_Long_AA_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_AAA.GA_Hun_Long_AAA_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_AAAA.GA_Hun_Long_AAAA_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_B_Draw.GA_Hun_Long_B_Draw_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_B.GA_Hun_Long_B_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_BB.GA_Hun_Long_BB_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_A_DashDraw.GA_Hun_Long_A_DashDraw_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_A_Dash.GA_Hun_Long_A_Dash_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_B_DashDraw.GA_Hun_Long_B_DashDraw_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_B_Dash.GA_Hun_Long_B_Dash_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Air/GA_Hun_Long_Air_B_Draw.GA_Hun_Long_Air_B_Draw_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Air/GA_Hun_Long_Air_A_Draw.GA_Hun_Long_Air_A_Draw_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_AB.GA_Hun_Long_AB_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_AAB.GA_Hun_Long_AAB_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_AAAB.GA_Hun_Long_AAAB_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_B_Snap.GA_Hun_Long_B_Snap_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_A_Snap.GA_Hun_Long_A_Snap_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_Buff.GA_Hun_Long_Buff_C",
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_BBB_New.GA_Hun_Long_BBB_New_C"
+  ],
+  "equip_abilities": {
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Skill_02_B.GA_ChangHong_Skill_02_B_C": {
+      "display_name": "轻击一段·斩刺二连",
+      "ability_tags": [
+        "Ability.Action.Hun.Light.A.Draw",
+        "Ability.Action.Hun.Light.A.Normal",
+        "Ability.Action.Hun.Light.ADash.Normal",
+        "Ability.Action.Hun.Light.ADash.Draw",
+        "Ability.Action.Hun.Light.Snap"
+      ],
+      "activation_owned_tags": [
+        "Ability.Action.Hun.Light.A.Draw",
+        "Ability.Action.Hun.Light.A.Normal"
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Skill_02_C.GA_ChangHong_Skill_02_C_C": {
+      "display_name": "轻击二段·单斩",
+      "tag": "Ability.Action.Hun.Light.AA"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Skill_02_A.GA_ChangHong_Skill_02_A_C": {
+      "display_name": "轻击三段·左右双斩",
+      "tag": "Ability.Action.Hun.Light.AAA"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Skill_02_F.GA_ChangHong_Skill_02_F_C": {
+      "display_name": "轻击四段·连环横扫",
+      "tag": "Ability.Action.Hun.Light.AAAA"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/NotUse/GA_ChangHong_Skill_05.GA_ChangHong_Skill_05_C": {
+      "display_name": "轻击五段·蓄雷震击",
+      "tag": "Ability.Action.Hun.Light.AAAAA"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Special_01_A.GA_ChangHong_Special_01_A_C": {
+      "display_name": "重击一段·挥斩",
+      "ability_tags": [
+        "Ability.Action.Hun.Heavy.Atk01",
+        "Ability.Action.Hun.Heavy.DrawAtk01"
+      ],
+      "activation_owned_tags": [
+        "Ability.Action.Hun.Heavy.Atk01"
+      ],
+      "current_input": "/PBZInput/InputActions/IA_AttackH_Press.IA_AttackH_Press"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Special_03_A.GA_ChangHong_Special_03_A_C": {
+      "display_name": "重击二段·二连斩",
+      "ability_tags": [
+        "Ability.Action.Hun.Heavy.Atk02",
+        "Ability.Action.Hun.Heavy.ComboAtk_N1H1"
+      ],
+      "activation_owned_tags": [
+        "Ability.Action.Hun.Heavy.Atk02"
+      ],
+      "current_input": "/PBZInput/InputActions/IA_AttackH_Press.IA_AttackH_Press"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Special_03_B.GA_ChangHong_Special_03_B_C": {
+      "display_name": "重击三段·重刺",
+      "tag": "Ability.Action.Hun.Heavy.Atk03",
+      "current_input": "/PBZInput/InputActions/IA_AttackH_Press.IA_AttackH_Press"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Heavy_01.GA_ChangHong_Heavy_01_C": {
+      "display_name": "重击接轻击·横扫",
+      "tag": "Ability.Action.Hun.Light.SnakeDual.ABAA"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_07.GA_ChangHong_Skill_07_C": {
+      "display_name": "重击接轻击·乱舞",
+      "tag": "Ability.Action.Hun.Light.SnakeDual.ABABA"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/NotUse/GA_ChangHong_Skill_ShakeSpearHead.GA_ChangHong_Skill_ShakeSpearHead_C": {
+      "display_name": "重击接轻击·旋身甩枪",
+      "tag": "Ability.Action.Hun.Light.SnakeDual.ABABAA"
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_C.GA_Hun_Long_C_C": {
+      "display_name": "地面绝技·惊雷坠",
+      "activation_owned_tags": [],
+      "current_input": "/PBZInput/InputActions/IA_CombatArt.IA_CombatArt",
+      "activation_blocked_tags": [
+        "CharacterState.Hitreact.Phase.Combo",
+        "CharacterState.Dead",
+        "CharacterState.AbilityState.Stance.HoldingStanceKey"
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Air/GA_Hun_Long_Air_A.GA_Hun_Long_Air_A_C": {
+      "display_name": "空中轻击·黑光跳劈",
+      "ability_tags": [
+        "Ability.Action.Hun.Light.Air.A.Normal",
+        "Ability.Action.Hun.Light.Air.A.Draw"
+      ],
+      "activation_owned_tags": [
+        "Ability.Action.Hun.Light.Air.A.Normal"
+      ],
+      "activation_required_tags": [
+        "CharacterState.Space.Air"
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Air/GA_Hun_Long_Air_B.GA_Hun_Long_Air_B_C": {
+      "display_name": "空中重击·旋枪坠击",
+      "ability_tags": [
+        "Ability.Action.Hun.Heavy.AirAtk01",
+        "Ability.Action.Hun.Heavy.DrawAirAtk01"
+      ],
+      "activation_owned_tags": [
+        "Ability.Action.Hun.Heavy.AirAtk01"
+      ],
+      "activation_required_tags": [
+        "CharacterState.Space.Air"
+      ],
+      "current_input": "/PBZInput/InputActions/IA_AttackH_Press.IA_AttackH_Press"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Special_06.GA_ChangHong_Special_06_C": {
+      "display_name": "防御派生·引雷强化",
+      "tag": "Ability.Action.Hun.Special.Long.Buff",
+      "current_input": "/PBZInput/InputActions/IA_CombatArt.IA_CombatArt",
+      "activation_required_tags": [
+        "CharacterState.Space.Ground",
+        "CharacterState.AbilityState.Stance.HoldingStanceKey"
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Grab/GA_ChangHong_Grab_01_GEx.GA_ChangHong_Grab_01_GEx_C": {
+      "display_name": "防御派生·雷枪投",
+      "tag": "Ability.Action.Hun.Heavy.DualHook.Grab",
+      "current_input": "/PBZInput/InputActions/IA_Execution.IA_Execution",
+      "activation_required_tags": [
+        "CharacterState.Space.Ground",
+        "CharacterState.AbilityState.Stance.HoldingStanceKey"
+      ],
+      "activation_owned_tags": [
+        "Ability.Action.Execution",
+        "Ability.Action.Hun.Heavy.DualHook.Grab"
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Special_01.GA_ChangHong_Special_01_C": {
+      "display_name": "闪避轻击·后撤枪波",
+      "tag": "Ability.Action.Hun.Light.SnakeDual.BA",
+      "activation_owned_tags": [
+        "Ability.Action.Hun.Light.SnakeDual.BA"
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_JumpSmash.GA_ChangHong_Skill_JumpSmash_C": {
+      "display_name": "后撤追击·黑光跳劈",
+      "tag": "Ability.Action.Hun.Light.SnakeDual.BAA",
+      "activation_owned_tags": [
+        "Ability.Action.Hun.Light.SnakeDual.BAA"
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Special_05_L_Fast.GA_ChangHong_Special_05_L_Fast_C": {
+      "display_name": "闪避轻击·左闪快枪",
+      "tag": "Ability.Action.Hun.Light.SnakeDual.ABA"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Special_05_R.GA_ChangHong_Special_05_R_C": {
+      "display_name": "轻击追击·右闪突刺",
+      "ability_tags": [
+        "Ability.Action.Hun.Light.SnakeDual.BABA"
+      ],
+      "activation_owned_tags": [
+        "Ability.Action.Hun.Light.SnakeDual.BABA"
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_06.GA_ChangHong_Skill_06_C": {
+      "display_name": "重击追击·雷枪突刺",
+      "ability_tags": [
+        "Ability.Action.Hun.Heavy.SnakeDual.BAB",
+        "Ability.Action.Hun.Heavy.DashAtk01",
+        "Ability.Action.Hun.Heavy.DrawDashAtk01",
+        "Ability.Action.Hun.Heavy.Snap"
+      ],
+      "activation_owned_tags": [
+        "Ability.Action.Hun.Heavy.SnakeDual.BAB"
+      ],
+      "current_input": "/PBZInput/InputActions/IA_AttackH_Press.IA_AttackH_Press"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Middle_01.GA_ChangHong_Middle_01_C": {
+      "display_name": "惊雷枪法·一式",
+      "tag": "Ability.Action.Hun.Heavy.SnakeDual.AB",
+      "current_input": "/PBZInput/InputActions/IA_AttackH_Press.IA_AttackH_Press"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Middle_02.GA_ChangHong_Middle_02_C": {
+      "display_name": "惊雷枪法·二式",
+      "tag": "Ability.Action.Hun.Heavy.SnakeDual.ABB",
+      "current_input": "/PBZInput/InputActions/IA_AttackH_Press.IA_AttackH_Press"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Skill_02_D.GA_ChangHong_Skill_02_D_C": {
+      "display_name": "惊雷枪法·三式",
+      "tag": "Ability.Action.Hun.Heavy.SnakeDual.ABAB",
+      "current_input": "/PBZInput/InputActions/IA_AttackH_Press.IA_AttackH_Press"
+    },
+    "/PBZCombatAsset/ActorData/Mobs/034_EMei/Ability/Sword/Abilities/GA_EMei_Sword_Special_08.GA_EMei_Sword_Special_08_C": {
+      "display_name": "惊雷枪法·四式（雷霆再临）",
+      "tag": "Ability.Action.Hun.Heavy.SnakeDual.ABABB",
+      "current_input": "/PBZInput/InputActions/IA_AttackH_Press.IA_AttackH_Press"
+    }
+  },
+  "main_weapon_timelines": {
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_C.GA_Hun_Long_C_C": {
+      "Main": {
+        "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_CA_01.GA_ChangHong_CA_01_C"
+      }
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Air/GA_Hun_Long_Air_A.GA_Hun_Long_Air_A_C": {
+      "Main": {
+        "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_JumpSmash.GA_ChangHong_Skill_JumpSmash_C"
+      }
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Air/GA_Hun_Long_Air_B.GA_Hun_Long_Air_B_C": {
+      "Main": {
+        "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Special_04.GA_ChangHong_Special_04_C"
+      }
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_SWT.GA_Hun_Long_SWT_C": {
+      "Main": {
+        "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/ShachiAbility/ThunderSpear/GA_ThunderSpear_DodgeAttack_01.GA_ThunderSpear_DodgeAttack_01_C"
+      }
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/PoJun/GA_Hun_PoJun_SWT_02.GA_Hun_PoJun_SWT_02_C": {
+      "Main": {
+        "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/ShachiAbility/ThunderSpear/GA_ThunderSpear_DodgeAttack_01.GA_ThunderSpear_DodgeAttack_01_C"
+      }
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_06.GA_ChangHong_Skill_06_C": {
+      "Main": {
+        "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/ShachiAbility/ThunderSpear/GA_ThunderSpear_Dash.GA_ThunderSpear_Dash_C",
+        "source_timeline": "Dash_B_Shoot_F"
+      },
+      "Skill_06_01": {
+        "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/ShachiAbility/ThunderSpear/GA_ThunderSpear_Dash.GA_ThunderSpear_Dash_C",
+        "source_timeline": "Dash_F_Combo"
+      }
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Middle_01.GA_ChangHong_Middle_01_C": {
+      "Main": {
+        "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/ShachiAbility/ThunderSpear/GA_ThunderSpear_Normal_01.GA_ThunderSpear_Normal_01_C",
+        "melee_hit_ultimate_charge": 0.5
+      }
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Middle_02.GA_ChangHong_Middle_02_C": {
+      "Main": {
+        "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/ShachiAbility/ThunderSpear/GA_ThunderSpear_Normal_02.GA_ThunderSpear_Normal_02_C",
+        "melee_hit_ultimate_charge": 0.5
+      }
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Skill_02_D.GA_ChangHong_Skill_02_D_C": {
+      "Main": {
+        "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/ShachiAbility/ThunderSpear/GA_ThunderSpear_Normal_03.GA_ThunderSpear_Normal_03_C",
+        "melee_hit_ultimate_charge": 0.25
+      }
+    },
+    "/PBZCombatAsset/ActorData/Mobs/034_EMei/Ability/Sword/Abilities/GA_EMei_Sword_Special_08.GA_EMei_Sword_Special_08_C": {
+      "Main": {
+        "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/ShachiAbility/ThunderSpear/GA_ThunderSpear_SpecialAttack_04.GA_ThunderSpear_SpecialAttack_04_C",
+        "near_target_branch": {
+          "event_tag": "GameplayEvent.Ability.ThunderSpear.CheckDistance",
+          "max_distance": 500,
+          "target_timeline": "KickMiss"
+        }
+      },
+      "KickMiss": {
+        "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/ShachiAbility/ThunderSpear/GA_ThunderSpear_SpecialAttack_04.GA_ThunderSpear_SpecialAttack_04_C",
+        "source_timeline": "NearTimeline"
+      }
+    }
+  },
+  "timeline_effects": {
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Special_03_B.GA_ChangHong_Special_03_B_C": {
+      "Main": [
+        {
+          "target_guid": "1F2B04BF-463D0BE5-198CABAD-2B97F91C",
+          "action_phase": {
+            "combo_start": 1.45,
+            "cancel_start": 2.08
+          }
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Special_01.GA_ChangHong_Special_01_C": {
+      "Main": [
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_Counter.GA_Hun_Long_Counter_C",
+          "source_guid": "1E2DC21B-49AE28B5-4CB4BAB4-D68F4E5E",
+          "ignored_tags": [
+            "CharacterState.Armed"
+          ]
+        },
+        {
+          "target_guid": "9F2BB7DD-46E5D790-B131A3B6-659489F1",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 35, 180.5]
+          }
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_JumpSmash.GA_ChangHong_Skill_JumpSmash_C": {
+      "Main": [
+        {
+          "target_guid": "A462F19D-45D4F5F8-FA9FD09D-024D1B71",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 35, 180.5]
+          }
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Special_05_L_Fast.GA_ChangHong_Special_05_L_Fast_C": {
+      "Main": [
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_Counter.GA_Hun_Long_Counter_C",
+          "source_guid": "1E2DC21B-49AE28B5-4CB4BAB4-D68F4E5E",
+          "ignored_tags": [
+            "CharacterState.Armed"
+          ]
+        },
+        {
+          "target_guid": "1F2B04BF-463D0BE5-198CABAD-2B97F91C",
+          "action_phase": {
+            "combo_start": 2.5177247,
+            "cancel_start": 3.1
+          }
+        },
+        {
+          "target_guid": "9F2BB7DD-46E5D790-B131A3B6-659489F1",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [48, 48, 180.5]
+          }
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Heavy_01.GA_ChangHong_Heavy_01_C": {
+      "Main": [
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Heavy_01.GA_ChangHong_Heavy_01_C",
+          "source_guid": "9F2BB7DD-46E5D790-B131A3B6-659489F1",
+          "target_guid": "9F2BB7DD-46E5D790-B131A3B6-659489F1",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 32, 180.5]
+          }
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_07.GA_ChangHong_Skill_07_C": {
+      "Main": [
+        {
+          "target_guid": "1F2B04BF-463D0BE5-198CABAD-2B97F91C",
+          "action_phase": {
+            "combo_start": 4.4149746,
+            "cancel_start": 5.05
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_07.GA_ChangHong_Skill_07_C",
+          "source_guid": "9F2BB7DD-46E5D790-B131A3B6-659489F1",
+          "target_guid": "9F2BB7DD-46E5D790-B131A3B6-659489F1",
+          "ignored_tags": [],
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 32, 180.5]
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_07.GA_ChangHong_Skill_07_C",
+          "source_guid": "C69FA51F-40278A46-D87491A1-113A6783",
+          "target_guid": "C69FA51F-40278A46-D87491A1-113A6783",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 32, 180.5]
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_07.GA_ChangHong_Skill_07_C",
+          "source_guid": "9F9CF3F3-436A0061-64929781-D7D2EBA8",
+          "target_guid": "9F9CF3F3-436A0061-64929781-D7D2EBA8",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 32, 180.5]
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_07.GA_ChangHong_Skill_07_C",
+          "source_guid": "6E9F2756-4057A639-6AEC9197-04AB8D2C",
+          "target_guid": "6E9F2756-4057A639-6AEC9197-04AB8D2C",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 32, 180.5]
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_07.GA_ChangHong_Skill_07_C",
+          "source_guid": "8846A0D6-4A5BD4A4-ACC64683-3F20FF40",
+          "target_guid": "8846A0D6-4A5BD4A4-ACC64683-3F20FF40",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 32, 180.5]
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_07.GA_ChangHong_Skill_07_C",
+          "source_guid": "121DCD62-4F441A8D-AD887499-0164CFD5",
+          "target_guid": "121DCD62-4F441A8D-AD887499-0164CFD5",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 32, 180.5]
+          }
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/NotUse/GA_ChangHong_Skill_ShakeSpearHead.GA_ChangHong_Skill_ShakeSpearHead_C": {
+      "Main": [
+        {
+          "target_guid": "F34E8090-4DF8CDD1-D0C3BFAE-6C092811",
+          "action_phase": {
+            "combo_start": 2.443773,
+            "cancel_start": 3.22
+          }
+        },
+        {
+          "target_guid": "BCB4F9C1-49CCF974-A736BA8D-8F5139A9",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "8474D43B-4C8D048D-E296AE9F-7C6F91A2",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "EFCB5F6B-48CD6815-41F8C28A-C1399603",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "DDEF6E22-46597788-6B4F0DB6-FCE5AA3E",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "F48DBC9A-48D9A2DF-E1A453A5-3749CAB4",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [36, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "158AAE80-43A065F0-D947329E-FBEFE1A0",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [48, 65, 323.73]
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/NotUse/GA_ChangHong_Skill_ShakeSpearHead.GA_ChangHong_Skill_ShakeSpearHead_C",
+          "source_guid": "428AC037-4C7B82E7-1D9E35B6-A45D7994",
+          "target_guid": "428AC037-4C7B82E7-1D9E35B6-A45D7994",
+          "ignored_tags": [],
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Grab/GA_ChangHong_Grab_01_GEx.GA_ChangHong_Grab_01_GEx_C": {
+      "ExecutionTimeline": [
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/NotUse/GA_ChangHong_Skill_ShakeSpearHead.GA_ChangHong_Skill_ShakeSpearHead_C",
+          "source_timeline": "Main",
+          "source_guid": "A4FDA891-477C6445-19AF649B-2A1CF11E",
+          "target_guid": "3BB887AC-42D76713-154B4391-99E09AC4"
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Special_03_A.GA_ChangHong_Special_03_A_C": {
+      "Main": [
+        {
+          "target_guid": "9F2BB7DD-46E5D790-B131A3B6-659489F1",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [36, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "3EB15B45-4BD58E2D-567C61B4-2E8E2224",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [44, 65, 323.73]
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/053_ChangHong_P2/Ability/Spear/Attack/GA_ChangHong_P2_Special_07_A.GA_ChangHong_P2_Special_07_A_C",
+          "source_guid": "7D211344-452AF9D8-721BDEA0-682A95A9",
+          "target_guid": "B18A5D15-472F0D03-4EF4F4BC-B8B41080",
+          "required_tags": [
+            "CharacterState.AbilityState.ChangHong.P1.ThunderState"
+          ]
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/053_ChangHong_P2/Ability/Spear/Attack/GA_ChangHong_P2_Special_07_A.GA_ChangHong_P2_Special_07_A_C",
+          "source_guid": "E0EEFAEC-41103596-32F81AA4-96F17482",
+          "target_guid": "3C522E99-489EAAFB-8C0E75B2-8FAD664C",
+          "required_tags": [
+            "CharacterState.AbilityState.ChangHong.P1.ThunderState"
+          ]
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Special_06.GA_ChangHong_Special_06_C": {
+      "Main": [
+        {
+          "target_guid": "9F2BB7DD-46E5D790-B131A3B6-659489F1",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [44, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "A4BEAD5D-47DA0C56-A0D95188-EC8FEE60",
+          "remove": true
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Special_01_A.GA_ChangHong_Special_01_A_C": {
+      "Main": [
+        {
+          "target_guid": "1F2B04BF-463D0BE5-198CABAD-2B97F91C",
+          "action_phase": {
+            "combo_start": 0.9490005,
+            "cancel_start": 1.55
+          }
+        },
+        {
+          "target_guid": "9F2BB7DD-46E5D790-B131A3B6-659489F1",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 35, 180.5]
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_Counter.GA_Hun_Long_Counter_C",
+          "source_guid": "1E2DC21B-49AE28B5-4CB4BAB4-D68F4E5E",
+          "ignored_tags": [
+            "CharacterState.Armed"
+          ]
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Skill_02_B.GA_ChangHong_Skill_02_B_C": {
+      "Main": [
+        {
+          "target_guid": "3800E359-47EE9481-B5BB8B9D-9DFDFEE4",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 35, 180.5]
+          }
+        },
+        {
+          "target_guid": "3C75211A-42F62D23-C5BA1AA6-D3B16B72",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "AF262AE8-4D5FC581-7EE247B4-983CCC51",
+          "remove": true
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_Counter.GA_Hun_Long_Counter_C",
+          "source_guid": "1E2DC21B-49AE28B5-4CB4BAB4-D68F4E5E",
+          "ignored_tags": [
+            "CharacterState.Armed"
+          ]
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Skill_02_C.GA_ChangHong_Skill_02_C_C": {
+      "Main": [
+        {
+          "target_guid": "1F2B04BF-463D0BE5-198CABAD-2B97F91C",
+          "action_phase": {
+            "combo_start": 1.241991,
+            "cancel_start": 1.8
+          }
+        },
+        {
+          "target_guid": "DBDC0BD4-4856865D-620EB594-FF9EAC55",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 35, 180.5]
+          }
+        },
+        {
+          "target_guid": "AD40A276-484B242A-A2B64E83-93744E2A",
+          "remove": true
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Skill_02_A.GA_ChangHong_Skill_02_A_C": {
+      "Main": [
+        {
+          "target_guid": "9F2BB7DD-46E5D790-B131A3B6-659489F1",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 35, 180.5]
+          }
+        },
+        {
+          "target_guid": "E95EE13E-4E50C443-62AE038C-5CEE4350",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [20, -30, 35],
+            "extent": [50, 57, 165]
+          }
+        },
+        {
+          "target_guid": "C8DB31BC-43692E74-6894E3AF-3540C091",
+          "remove": true
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Skill_02_F.GA_ChangHong_Skill_02_F_C": {
+      "Main": [
+        {
+          "target_guid": "D4C43361-4609C3BE-4F56EDA9-89C65687",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [36, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "A0E42088-48E149B2-25429C92-DD85F925",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "BC931F09-42E326B2-3C9574AF-9B461B36",
+          "remove": true
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Skill_02_F.GA_ChangHong_Skill_02_F_C",
+          "source_guid": "87B97A16-4F1AF665-2399F79F-B7667494",
+          "target_guid": "87B97A16-4F1AF665-2399F79F-B7667494",
+          "required_tags": [
+            "Ability.Action.Hun.Light.AAAA"
+          ]
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/NotUse/GA_ChangHong_Skill_05.GA_ChangHong_Skill_05_C": {
+      "Main": [
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Special_06.GA_ChangHong_Special_06_C",
+          "source_guid": "6119BAC4-41F9E392-2ADC3CBC-6A30A4F4",
+          "target_guid": "0575741F-4C47EB09-5D349083-A73BA1C6"
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/NotUse/GA_ChangHong_Skill_05.GA_ChangHong_Skill_05_C",
+          "source_guid": "BD83D6B6-4EAD8E74-1851A8B8-321720B1",
+          "target_guid": "BD83D6B6-4EAD8E74-1851A8B8-321720B1",
+          "required_tags": [
+            "Ability.Action.Hun.Light.AAAAA"
+          ]
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_C.GA_Hun_Long_C_C": {
+      "Main": [
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_CA_01.GA_ChangHong_CA_01_C",
+          "source_guid": "B844AEDB-4DED144D-99820D88-3D033C05",
+          "target_guid": "B844AEDB-4DED144D-99820D88-3D033C05",
+          "bullet_hit_effect": {
+            "gameplay_effect": "/PBZCombatAsset/Prototypes/GameplayEffects/Inflictions/GE_Electrified_Mob.GE_Electrified_Mob_C",
+            "replace_attack_tag": "Damage.Attack.Target.ElectrifiedAccumulation"
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_CA_01.GA_ChangHong_CA_01_C",
+          "source_guid": "3CCA49AF-4F8904A7-0E897C94-B7174118",
+          "target_guid": "3CCA49AF-4F8904A7-0E897C94-B7174118",
+          "bullet_hit_effect": {
+            "gameplay_effect": "/PBZCombatAsset/Prototypes/GameplayEffects/Inflictions/GE_Electrified_Mob.GE_Electrified_Mob_C",
+            "replace_attack_tag": "Damage.Attack.Target.ElectrifiedAccumulation",
+            "follow_emitters": true
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_CA_01.GA_ChangHong_CA_01_C",
+          "source_guid": "49995C1C-4FC71336-5C050D80-EEB3A2AC",
+          "target_guid": "49995C1C-4FC71336-5C050D80-EEB3A2AC",
+          "bullet_hit_effect": {
+            "gameplay_effect": "/PBZCombatAsset/Prototypes/GameplayEffects/Inflictions/GE_Electrified_Mob.GE_Electrified_Mob_C",
+            "replace_attack_tag": "Damage.Attack.Target.ElectrifiedAccumulation",
+            "follow_emitters": true
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_CA_01.GA_ChangHong_CA_01_C",
+          "source_guid": "2BAEF21F-41E570F6-706BBDAF-05396AAC",
+          "target_guid": "2BAEF21F-41E570F6-706BBDAF-05396AAC",
+          "bullet_hit_effect": {
+            "gameplay_effect": "/PBZCombatAsset/Prototypes/GameplayEffects/Inflictions/GE_Electrified_Mob.GE_Electrified_Mob_C"
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_Counter.GA_Hun_Long_Counter_C",
+          "source_guid": "1E2DC21B-49AE28B5-4CB4BAB4-D68F4E5E",
+          "ignored_tags": [
+            "CharacterState.Armed"
+          ]
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/053_ChangHong_P2/Ability/Spear/Attack/GA_ChangHong_P2_Skill_03.GA_ChangHong_P2_Skill_03_C",
+          "source_guid": "9F83CC79-4E15F1FA-2FD839A8-15488F49",
+          "start_time": 3.2877605,
+          "duration": 0.2574227,
+          "bullet_hit_effect": {
+            "gameplay_effect": "/PBZCombatAsset/Prototypes/GameplayEffects/Inflictions/GE_Electrified_Mob.GE_Electrified_Mob_C",
+            "replace_attack_tag": "Damage.Attack.Target.ElectrifiedAccumulation"
+          },
+          "required_tags": [
+            "CharacterState.AbilityState.ChangHong.P1.ThunderState"
+          ]
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/053_ChangHong_P2/Ability/Spear/Attack/GA_ChangHong_P2_Skill_03.GA_ChangHong_P2_Skill_03_C",
+          "source_guid": "B403737A-4323EA81-3D423FA7-1F96333E",
+          "start_time": 3.2877605,
+          "duration": 0.2574227,
+          "bullet_hit_effect": {
+            "gameplay_effect": "/PBZCombatAsset/Prototypes/GameplayEffects/Inflictions/GE_Electrified_Mob.GE_Electrified_Mob_C",
+            "replace_attack_tag": "Damage.Attack.Target.ElectrifiedAccumulation"
+          },
+          "required_tags": [
+            "CharacterState.AbilityState.ChangHong.P1.ThunderState"
+          ]
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/053_ChangHong_P2/Ability/Spear/Attack/GA_ChangHong_P2_Skill_03.GA_ChangHong_P2_Skill_03_C",
+          "source_guid": "02055A76-4377C885-ABFD38A2-98542FC9",
+          "start_time": 3.2877605,
+          "duration": 0.2574227,
+          "bullet_hit_effect": {
+            "gameplay_effect": "/PBZCombatAsset/Prototypes/GameplayEffects/Inflictions/GE_Electrified_Mob.GE_Electrified_Mob_C",
+            "replace_attack_tag": "Damage.Attack.Target.ElectrifiedAccumulation"
+          },
+          "required_tags": [
+            "CharacterState.AbilityState.ChangHong.P1.ThunderState"
+          ]
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/053_ChangHong_P2/Ability/Spear/Attack/GA_ChangHong_P2_Skill_03.GA_ChangHong_P2_Skill_03_C",
+          "source_guid": "F81BDB63-4DE45301-96996491-874439A5",
+          "start_time": 3.2877605,
+          "duration": 0.2574227,
+          "bullet_hit_effect": {
+            "gameplay_effect": "/PBZCombatAsset/Prototypes/GameplayEffects/Inflictions/GE_Electrified_Mob.GE_Electrified_Mob_C",
+            "replace_attack_tag": "Damage.Attack.Target.ElectrifiedAccumulation"
+          },
+          "required_tags": [
+            "CharacterState.AbilityState.ChangHong.P1.ThunderState"
+          ]
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Mobs/053_ChangHong_P2/Ability/Spear/Attack/GA_ChangHong_P2_Skill_03.GA_ChangHong_P2_Skill_03_C",
+          "source_guid": "C741D45C-49A1A8CE-BCDC1CAB-F49A655D",
+          "start_time": 3.2877605,
+          "duration": 0.2574227,
+          "bullet_hit_effect": {
+            "gameplay_effect": "/PBZCombatAsset/Prototypes/GameplayEffects/Inflictions/GE_Electrified_Mob.GE_Electrified_Mob_C",
+            "replace_attack_tag": "Damage.Attack.Target.ElectrifiedAccumulation"
+          },
+          "required_tags": [
+            "CharacterState.AbilityState.ChangHong.P1.ThunderState"
+          ]
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Air/GA_Hun_Long_Air_A.GA_Hun_Long_Air_A_C": {
+      "Main": [
+        {
+          "target_guid": "A462F19D-45D4F5F8-FA9FD09D-024D1B71",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 7.5],
+            "extent": [36, 35, 180.5]
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Air/GA_Hun_Long_Air_A_Draw.GA_Hun_Long_Air_A_Draw_C",
+          "source_guid": "E7BF70E9-45086602-B138368E-3115FAD8",
+          "start_time": 0,
+          "ignored_tags": [
+            "CharacterState.Armed"
+          ]
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Air/GA_Hun_Long_Air_A.GA_Hun_Long_Air_A_C",
+          "source_guid": "AB95D34E-4CB6F35C-4BE944A3-720DCA4F",
+          "start_time": 1.95
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Air/GA_Hun_Long_Air_B.GA_Hun_Long_Air_B_C": {
+      "Main": [
+        {
+          "target_guid": "9F2BB7DD-46E5D790-B131A3B6-659489F1",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [36, 65, 323.73]
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Air/GA_Hun_Long_Air_B_Draw.GA_Hun_Long_Air_B_Draw_C",
+          "source_guid": "46878113-48EF8216-4A2ADDBA-1F8EEF73",
+          "start_time": 0,
+          "ignored_tags": [
+            "CharacterState.Armed"
+          ]
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Air/GA_Hun_Long_Air_B.GA_Hun_Long_Air_B_C",
+          "source_guid": "EE99E9D1-49108CD6-242B8080-3DD0B247",
+          "start_time": 1.81
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_SWT.GA_Hun_Long_SWT_C": {
+      "Main": [
+        {
+          "target_guid": "71A1D8AA-41752812-15B99B87-03CA7F5F",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "B899BE14-4F5710AC-22950389-26A64D4C",
+          "remove": true
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Players/Hun/Abilities/PoJun/GA_Hun_PoJun_SWT_02.GA_Hun_PoJun_SWT_02_C": {
+      "Main": [
+        {
+          "target_guid": "71A1D8AA-41752812-15B99B87-03CA7F5F",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "B899BE14-4F5710AC-22950389-26A64D4C",
+          "remove": true
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Skill_06.GA_ChangHong_Skill_06_C": {
+      "Main": [
+        {
+          "target_guid": "7267F0C0-4CEEC4C2-9C944AAA-3FDD95C5",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_Counter.GA_Hun_Long_Counter_C",
+          "source_guid": "1E2DC21B-49AE28B5-4CB4BAB4-D68F4E5E",
+          "start_time": 1.44,
+          "ignored_tags": [
+            "CharacterState.Armed"
+          ]
+        }
+      ],
+      "Skill_06_01": [
+        {
+          "target_guid": "3B6A0B56-4C6B6D18-435562A5-A73E6226",
+          "remove": true
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Special_05_R.GA_ChangHong_Special_05_R_C": {
+      "Main": [
+        {
+          "target_guid": "9F2BB7DD-46E5D790-B131A3B6-659489F1",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [44, 65, 323.73]
+          }
+        },
+        {
+          "source_ability": "/PBZCombatAsset/ActorData/Players/Hun/Abilities/LongBlade/Default/GA_Hun_Long_Counter.GA_Hun_Long_Counter_C",
+          "source_guid": "1E2DC21B-49AE28B5-4CB4BAB4-D68F4E5E",
+          "ignored_tags": [
+            "CharacterState.Armed"
+          ]
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Middle_01.GA_ChangHong_Middle_01_C": {
+      "Main": [
+        {
+          "target_guid": "20522642-482F8700-71CC2F81-F02E5D11",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "D47447AD-4714C70C-0FA8C480-88F1278E",
+          "remove": true
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/GA_ChangHong_Middle_02.GA_ChangHong_Middle_02_C": {
+      "Main": [
+        {
+          "target_guid": "20522642-482F8700-71CC2F81-F02E5D11",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "3BD7E001-42E3C0F4-9364E1B7-033B2828",
+          "remove": true
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/049_ChangHong/Ability/Spear/Abilities/Branch/GA_ChangHong_Skill_02_D.GA_ChangHong_Skill_02_D_C": {
+      "Main": [
+        {
+          "target_guid": "CB233BC7-423B6BBB-470E5790-753CB50C",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "71A1D8AA-41752812-15B99B87-03CA7F5F",
+          "melee_sweep_box": {
+            "avatar_socket": "weapon_r_Socket",
+            "offset": [0, 0, 155.2],
+            "extent": [24, 65, 323.73]
+          }
+        },
+        {
+          "target_guid": "1D2E6B15-4DA010BB-532E43B2-4F644CA9",
+          "remove": true
+        }
+      ]
+    },
+    "/PBZCombatAsset/ActorData/Mobs/034_EMei/Ability/Sword/Abilities/GA_EMei_Sword_Special_08.GA_EMei_Sword_Special_08_C": {
+      "Main": [
+        {
+          "target_guid": "B899BE14-4F5710AC-22950389-26A64D4C",
+          "remove": true
+        }
+      ],
+      "KickMiss": [
+        {
+          "target_guid": "F57634DB-4E544442-98FED79A-D16C4C2B",
+          "remove": true
+        }
+      ]
+    }
+  },
+  "weapon_combos": {
+    "/PBZInput/InputActions/IA_AttackL_Press.IA_AttackL_Press": {
+      "bindings": [
+        {
+          "priority": -3,
+          "description": "枪法追击",
+          "tag_condition_data": {
+            "CharacterState.Space.Ground": {
+              "combos": [
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.SnakeDual.BA"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.SnakeDual.BAA"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.SnakeDual.ABA"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.A.Draw"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.SnakeDual.BAA"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.AA"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.SnakeDual.BABA"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.AA"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Heavy.SnakeDual.BAB"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.SnakeDual.ABAA"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "priority": -2,
+          "description": "后撤与左右闪",
+          "tag_condition_data": {
+            "CharacterState.Space.Ground": {
+              "combos": [
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Dash.Direction.B"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.SnakeDual.BA"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Dash.Direction.N"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.SnakeDual.BA"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Dash.Direction.L"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.SnakeDual.ABA"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Dash.Direction.R"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.A.Draw"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "priority": -1,
+          "description": "疾跑与其他闪避",
+          "tag_condition_data": {
+            "CharacterState.Space.Ground": {
+              "actions": [
+                {
+                  "required_tags": [
+                    "CharacterState.Native.Attitude.Sprinting"
+                  ],
+                  "ignored_tags": [
+                    "Ability.Action.Hun.Dash.Direction.B",
+                    "Ability.Action.Hun.Dash.Direction.N",
+                    "Ability.Action.Hun.Dash.Direction.L"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.A.Draw"
+                }
+              ],
+              "combos": [
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Dash"
+                  ],
+                  "ignored_tags": [
+                    "Ability.Action.Hun.Dash.Direction.B",
+                    "Ability.Action.Hun.Dash.Direction.N",
+                    "Ability.Action.Hun.Dash.Direction.L"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.A.Draw"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.ContinuousDash"
+                  ],
+                  "ignored_tags": [
+                    "Ability.Action.Hun.Dash.Direction.B",
+                    "Ability.Action.Hun.Dash.Direction.N",
+                    "Ability.Action.Hun.Dash.Direction.L"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.A.Draw"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.PerfectDodge"
+                  ],
+                  "ignored_tags": [
+                    "Ability.Action.Hun.Dash.Direction.B",
+                    "Ability.Action.Hun.Dash.Direction.N",
+                    "Ability.Action.Hun.Dash.Direction.L"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.A.Draw"
+                },
+                {
+                  "required_tags": [
+                    "CharacterState.Native.Attitude.Sprinting"
+                  ],
+                  "ignored_tags": [
+                    "Ability.Action.Hun.Dash.Direction.B",
+                    "Ability.Action.Hun.Dash.Direction.N",
+                    "Ability.Action.Hun.Dash.Direction.L"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.A.Draw"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "priority": 3,
+          "description": "重击转轻击与轻击派生续段",
+          "tag_condition_data": {
+            "CharacterState.Space.Ground": {
+              "combos": [
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Heavy.Atk01"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.SnakeDual.ABAA"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Heavy.Atk02"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.SnakeDual.ABABA"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Heavy.Atk03"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.SnakeDual.ABABAA"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.SnakeDual.ABAA"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.SnakeDual.ABABA"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.SnakeDual.ABABA"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.SnakeDual.ABABAA"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "description": "轻击衔接",
+          "tag_condition_data": {
+            "CharacterState.Space.Ground": {
+              "combos": [
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.AAAA"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.AAAAA"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.Air.A"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.AA"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Heavy.AirAtk01"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.AAA"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Weapon.Switch"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Light.AA"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "/PBZInput/InputActions/IA_AttackH_Press.IA_AttackH_Press": {
+      "bindings": [
+        {
+          "priority": -3,
+          "description": "疾跑或闪避后突刺",
+          "tag_condition_data": {
+            "CharacterState.Space.Ground": {
+              "actions": [
+                {
+                  "required_tags": [
+                    "CharacterState.Native.Attitude.Sprinting"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.BAB"
+                }
+              ],
+              "combos": [
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.SnakeDual.BA"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.BAB"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.SnakeDual.ABA"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.BAB"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.SnakeDual.BAA"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.AB"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.SnakeDual.BABA"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.AB"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Heavy.SnakeDual.BAB"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.Atk02"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Dash"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.BAB"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.ContinuousDash"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.BAB"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.PerfectDodge"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.BAB"
+                },
+                {
+                  "required_tags": [
+                    "CharacterState.Native.Attitude.Sprinting"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.BAB"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "priority": -2,
+          "description": "轻击转重击与惊雷枪法续段",
+          "tag_condition_data": {
+            "CharacterState.Space.Ground": {
+              "combos": [
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.A"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.AB"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.AA"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.ABB"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.AAA"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.ABAB"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Light.AAAA"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.ABABB"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Heavy.SnakeDual.AB"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.ABB"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Heavy.SnakeDual.ABB"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.ABAB"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Heavy.SnakeDual.ABAB"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.SnakeDual.ABABB"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "priority": -1,
+          "description": "地面三段重击",
+          "tag_condition_data": {
+            "CharacterState.Space.Ground": {
+              "actions": [
+                {
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey",
+                    "CharacterState.Native.Attitude.Sprinting",
+                    "CharacterState.AbilityState.KillBounsSnap",
+                    "Ability.Action.Hun.Light",
+                    "Ability.Action.Hun.Heavy"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.Atk01"
+                }
+              ],
+              "combos": [
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Heavy.Atk01"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.Atk02"
+                },
+                {
+                  "required_tags": [
+                    "Ability.Action.Hun.Heavy.Atk02"
+                  ],
+                  "ignored_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.Atk03"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "/PBZInput/InputActions/IA_CombatArt.IA_CombatArt": {
+      "bindings": [
+        {
+          "priority": -12,
+          "description": "引雷强化",
+          "tag_condition_data": {
+            "CharacterState.Space.Ground": {
+              "actions": [
+                {
+                  "required_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "ignored_tags": [
+                    "Ability.Action.Hun.Special.Long.Buff"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Special.Long.Buff"
+                }
+              ],
+              "combos": [
+                {
+                  "required_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "ignored_tags": [
+                    "Ability.Action.Hun.Special.Long.Buff"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Special.Long.Buff"
+                }
+              ],
+              "interrupt_lower": [
+                {
+                  "required_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "ignored_tags": [
+                    "Ability.Action.Hun.Special.Long.Buff"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Special.Long.Buff"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "/PBZInput/InputActions/IA_Execution.IA_Execution": {
+      "bindings": [
+        {
+          "priority": -12,
+          "description": "雷枪投",
+          "tag_condition_data": {
+            "CharacterState.Space.Ground": {
+              "actions": [
+                {
+                  "required_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "ignored_tags": [
+                    "Ability.Action.Hun.Heavy.DualHook.Grab"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.DualHook.Grab"
+                }
+              ],
+              "combos": [
+                {
+                  "required_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "ignored_tags": [
+                    "Ability.Action.Hun.Heavy.DualHook.Grab"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.DualHook.Grab"
+                }
+              ],
+              "interrupt_lower": [
+                {
+                  "required_tags": [
+                    "CharacterState.AbilityState.Stance.HoldingStanceKey"
+                  ],
+                  "ignored_tags": [
+                    "Ability.Action.Hun.Heavy.DualHook.Grab"
+                  ],
+                  "trigger_tag": "Ability.Action.Hun.Heavy.DualHook.Grab"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}
